@@ -9,10 +9,7 @@
 - Стадия рынка: Растущий
 - Тренд импорта: растёт
 - Прогноз: Стабильный прогноз
-- Период исследования: по 2026 год включительно; прогноз до 2036 года
-- Объём отчёта: 140 стр.
 - Актуальность данных: Декабрь 2026 г.
-- Стоимость: 109 800 ₽
 - Коды ТН ВЭД: 760611, 760612
 
 ## Тренды рынка
@@ -36,6 +33,34 @@
 6. Объем ввода зданий
 7. Прогнозирование рынка алюминиевых композитных панелей в России
 
+## Игроки рынка
+
+Производители: ООО `БИЛДЭКС`, ООО `АЛКОТЕК`, ООО `ПРОФФАСАДСТРОЙ`, ООО `АЛЬФА АЛЮМИНИЙ`, ООО `СИБАЛЮКС РЕСУРС`, ООО `КРАСПАН`, ООО `АЛЮКОМ`, ЗАО ТД `МАШКОМПЛЕКТ`, ООО `ГРОССТЕК`, ООО `СЕРВИС ТРЕЙД`
+
+Импортные бренды: ADEN METAL, REXBOND, ALMECO, SARAYBOND, BOTO, KARI, SHANGHAI LIXIANG ENTERPRISE DEVELOPMENT CO
+
+## Соседние рынки
+
+- [Стеклопластиковые трубы и фитинги](https://tebiz.ru/mi/rynok-stekloplastikovykh-trub-i-fitingov-v-rossii)
+- [Стеклопластиковая арматура](https://tebiz.ru/mi/rynok-stekloplastikovoj-armatury-v-rossii)
+- [Углеволокно](https://tebiz.ru/mi/rynok-uglevolokna-v-rossii)
+
+## Справочные материалы
+
+- [Глоссарий терминов анализа рынка](https://github.com/tebiz-group/tebiz-glossarij-rynkov)
+- [Методика расчёта ёмкости рынка](https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti)
+- [Как посчитать ёмкость рынка](https://github.com/tebiz-group/tebiz-kak-poschitat-emkost)
+- [Классификатор рынков](https://github.com/tebiz-group/tebiz-klassifikator-rynkov)
+- [Каталог рынков Tebiz на GitHub](https://github.com/tebiz-group/tebiz-market-catalog)
+- [Структура отчёта о рынке](https://github.com/tebiz-group/tebiz-report-template)
+- [Каталог рынков на tebiz.ru](https://tebiz.ru/mi/)
+- [Глоссарий на tebiz.ru](https://tebiz.ru/glossarij-rynka)
+- [Ёмкость рынка — разбор](https://tebiz.ru/emkost-rynka)
+
+## Контакт
+
+Tebiz Group — исследования товарных рынков России: [tebiz.ru](https://tebiz.ru).
+
 ## Данные для машинного чтения
 
 - data.json — структурированный паспорт рынка
@@ -46,6 +71,7 @@
 
 - **Версия 2026.1** (28.12.2026): обновление рынка по данным базы Tebiz Group.
 - **Версия 2026.2** (30.12.2026): обновление паспорта рынка и рыночных данных Tebiz Group.
+- **Версия 2027.1** (02.01.2027): обновление паспорта рынка и рыночных данных Tebiz Group.
 
 ## Лицензия
 
